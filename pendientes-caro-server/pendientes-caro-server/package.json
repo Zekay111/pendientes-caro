@@ -1,0 +1,17 @@
+{
+  "name": "pendientes-caro",
+  "version": "1.0.0",
+  "description": "Los pendientes de Caro - Aplicación de tareas con amor 💜",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["tasks", "todo", "personal"],
+  "author": "Nico",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2",
+    "bcrypt": "^5.1.1"
+  }
+}
